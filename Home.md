@@ -1,0 +1,52 @@
+Welcome to the que_hacen wiki!
+
+**# Installation of Nodejs on Ubuntu** 
+
+Execute command on terminal to install Nodejs
+
+`sudo apt-get update`
+
+`sudo apt-get install nodejs`
+
+install Nodejs NPM 
+If the package in the repositories suits your needs, this is all that you need to do to get set up with Node.js. In most cases, you'll also want to also install npm, which is the Node.js package manager. You can do this by typing:
+
+`sudo apt-get install npm`
+
+# **Installation of Nodejs on Centos**
+
+Execute command on terminal to install Nodejs
+Now, we pick the latest compressed source archive from Node.js website at http://nodejs.org/download/.
+
+`wget http://nodejs.org/dist/v0.10.4/node-v0.10.4.tar.gz`
+
+We could and should replace the url and use the more recent version of node.js, if there is one. Next, we are uncompressing the source files and move into that directory.
+
+`tar zxf node-v0.10.4.tar.gz`
+`cd node-v0.10.4`
+
+
+There are a few packages that we need to download from the CentOS repositories in order to compile the code. Use yum to get these now:
+
+`sudo yum install gcc gcc-c++`
+
+
+Now the source for Node.js is extracted and we're in the source directory. We can now prepare our compiler commands, by executing the configure script:
+
+`./configure`
+
+It will read the properties of our system to prepare compiler flags. Ie. it could be a system architecture (32/64bit, CPU specific flags etc). With it, we're ready to actually compile the source now. To do that, just type:
+
+`make`
+
+`make install`
+
+
+install Nodejs NPM 
+If the package in the repositories suits your needs, this is all that you need to do to get set up with Node.js. In most cases, you'll also want to also install npm, which is the Node.js package manager. You can do this by typing:
+
+`sudo yum install epel-release`
+
+`sudo yum install npm`
+
+
