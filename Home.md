@@ -65,7 +65,26 @@ or Download Zip
 There are some required NPM for this repository
 
 `sudo npm install node.io`
+
 `sudo npm install mongodb`
+
 `sudo npm install optimist`
+
+`sudo npm install async`
+
+
+now you can execute qh.js  with the following parameter
+
+`node qh.js`
+
+Options:
+  -a  Download links to sessions
+  -b  Download session html
+  -c  Populate iniciativa & votacion
+  -d  Download votacion XML files
+  -e  Download iniciativa html
+  -f  Export votaciones
+  -g  Export participacion
+  -i  Database Info
 
 
