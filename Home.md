@@ -1,6 +1,6 @@
 Welcome to the que_hacen wiki!
 
-#** Installation of Nodejs on Ubuntu** 
+# ** Installation of Nodejs on Ubuntu**
 
 Execute command on terminal to install Nodejs
 
@@ -49,6 +49,41 @@ If the package in the repositories suits your needs, this is all that you need t
 
 `sudo yum install npm`
 
+# **MongoDB installation on Centos**
+
+For a refresher on editing files with vim
+
+`vim /etc/yum.repos.d/mongodb.repo`
+
+Option A: If you are running a 64-bit system, add the following information to the file you’ve created, using i to insert:
+
+[mongodb]
+name=MongoDB Repository
+baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
+gpgcheck=0
+enabled=1
+
+Option B: If you are running a 32-bit system, add the following information to the file you’ve created, using i to insert:
+
+[mongodb]
+name=MongoDB Repository
+baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/i686/
+gpgcheck=0
+enabled=1
+
+
+Now Install MongoDB Yum
+
+`yum install mongo-10gen mongo-10gen-server`
+
+after installation , start mongodb on service
+
+
+`service mongod start`
+
+
+***
+
 
 # **Qué hacen los diputados**
 
@@ -77,14 +112,12 @@ now you can execute qh.js  with the following parameter
 
 `node qh.js`
 
-Options:
-  -a  Download links to sessions
-  -b  Download session html
-  -c  Populate iniciativa & votacion
-  -d  Download votacion XML files
-  -e  Download iniciativa html
-  -f  Export votaciones
-  -g  Export participacion
-  -i  Database Info
-
-
+ Options:
+1.   -a  Download links to sessions
+2.   -b  Download session html
+3.   -c  Populate iniciativa & votacion
+4.   -d  Download votacion XML files
+5.   -e  Download iniciativa html
+6.   -f  Export votaciones
+7.   -g  Export participacion
+8.   -i  Database Info
