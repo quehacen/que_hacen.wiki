@@ -1,6 +1,6 @@
 Welcome to the que_hacen wiki!
 
-**# Installation of Nodejs on Ubuntu** 
+#** Installation of Nodejs on Ubuntu** 
 
 Execute command on terminal to install Nodejs
 
@@ -48,5 +48,24 @@ If the package in the repositories suits your needs, this is all that you need t
 `sudo yum install epel-release`
 
 `sudo yum install npm`
+
+
+# **Qué hacen los diputados**
+
+Git Clone this Repository
+
+`git clone git://github.com/quehacen/que_hacen.git`
+
+`cd que_hacen`
+
+or Download Zip
+
+`https://github.com/quehacen/que_hacen/archive/master.zip`
+
+There are some required NPM for this repository
+
+`sudo npm install node.io`
+`sudo npm install mongodb`
+`sudo npm install optimist`
 
 
