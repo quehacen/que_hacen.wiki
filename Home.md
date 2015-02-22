@@ -112,7 +112,7 @@ now you can execute qh.js  with the following parameter
 
 `node qh.js`
 
-** Options:**
+**Options:**
 
 1.   -a  Download links to sessions
 
