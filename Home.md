@@ -1,6 +1,6 @@
 Welcome to the que_hacen wiki!
 
-# ** Installation of Nodejs on Ubuntu**
+# **Installation of Nodejs on Ubuntu**
 
 Execute command on terminal to install Nodejs
 
@@ -112,12 +112,20 @@ now you can execute qh.js  with the following parameter
 
 `node qh.js`
 
- Options:
+** Options: **
+
 1.   -a  Download links to sessions
+
 2.   -b  Download session html
+
 3.   -c  Populate iniciativa & votacion
+
 4.   -d  Download votacion XML files
+
 5.   -e  Download iniciativa html
+
 6.   -f  Export votaciones
+
 7.   -g  Export participacion
+
 8.   -i  Database Info
